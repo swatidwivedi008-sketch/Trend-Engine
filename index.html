@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TrendEngine.ai - Autonomous Content Machine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #0f172a; /* Slate 900 */
+        color: #e2e8f0; /* Slate 200 */
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #1e293b; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #475569; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #64748b; 
+      }
+
+      /* Print Styles for PDF Export (Backup) */
+      @media print {
+        @page { margin: 1.5cm; }
+        body { 
+          background-color: white !important; 
+          color: black !important; 
+          -webkit-print-color-adjust: exact; 
+        }
+        .no-print { display: none !important; }
+        main { margin-left: 0 !important; width: 100% !important; padding: 0 !important; }
+        
+        .service-match-container { padding: 0 !important; }
+        .grid { display: block !important; }
+        .service-card { 
+            break-inside: avoid; 
+            border: 1px solid #ccc !important; 
+            background: white !important; 
+            color: black !important;
+            box-shadow: none !important;
+            margin-bottom: 24px !important;
+            page-break-inside: avoid;
+            border-radius: 8px !important;
+        }
+        .service-card * { color: black !important; }
+        .service-card h3 { color: #000 !important; font-weight: bold !important; font-size: 18pt !important; }
+        .service-card .bg-slate-900\/50 { background-color: #f8fafc !important; border: 1px solid #eee !important; }
+        .service-card .bg-slate-800\/50 { background-color: white !important; border-bottom: 2px solid #eee !important; }
+        .service-card button { display: none !important; }
+        
+        .input-section { display: none !important; }
+        .print-header { display: block !important; margin-bottom: 30px; border-bottom: 2px solid black; padding-bottom: 10px; }
+      }
+      .print-header { display: none; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "jspdf": "https://esm.sh/jspdf@2.5.1",
+    "jspdf-autotable": "https://esm.sh/jspdf-autotable@3.8.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
